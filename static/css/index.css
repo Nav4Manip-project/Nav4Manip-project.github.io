@@ -1,0 +1,232 @@
+@font-face {
+  font-family: 'Linux Libertine';
+  src: url('../webfonts/linux-libertine/linux-libertine-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Linux Libertine';
+  src: url('../webfonts/linux-libertine/linux-libertine-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Linux Libertine';
+  src: url('../webfonts/linux-libertine/linux-libertine-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Linux Libertine';
+  src: url('../webfonts/linux-libertine/linux-libertine-bold-italic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+body, button, input, optgroup, select, textarea {
+  font-family: 'Linux Libertine', Georgia, serif;
+}
+
+
+.footer .icon-link {
+    font-size: 25px;
+    color: #000;
+}
+
+p {
+  font-size: 18px;
+}
+
+.link-block a {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.dnerf {
+  font-variant: small-caps;
+}
+
+
+.teaser .hero-body {
+  padding-top: 0;
+  padding-bottom: 3rem;
+}
+
+.teaser {
+  font-family: 'Linux Libertine', Georgia, serif;
+}
+
+
+.publication-title {
+}
+
+.publication-banner {
+  max-height: parent;
+
+}
+
+.publication-banner video {
+  position: relative;
+  left: auto;
+  top: auto;
+  transform: none;
+  object-fit: fit;
+}
+
+.publication-header .hero-body {
+}
+
+.publication-title {
+    font-family: 'Linux Libertine', Georgia, serif;
+}
+
+.publication-authors {
+    font-family: 'Linux Libertine', Georgia, serif;
+}
+
+.publication-venue {
+    color: #555;
+    width: fit-content;
+    font-weight: bold;
+}
+
+.publication-awards {
+    color: #ff3860;
+    width: fit-content;
+    font-weight: bolder;
+}
+
+.publication-authors {
+}
+
+.publication-authors a {
+   color: hsl(204, 86%, 53%) !important;
+}
+
+.publication-authors a:hover {
+    text-decoration: underline;
+}
+
+.author-block {
+  display: inline-block;
+}
+
+.publication-banner img {
+}
+
+.publication-authors {
+  /*color: #4286f4;*/
+}
+
+.publication-video {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+
+    overflow: hidden;
+    border-radius: 10px !important;
+}
+
+.publication-video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.publication-body img {
+}
+
+.results-carousel {
+  overflow: hidden;
+}
+
+.results-carousel .item {
+  margin: 5px;
+  overflow: hidden;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  padding: 0;
+  font-size: 0;
+}
+
+.results-carousel video {
+  margin: 0;
+}
+
+
+.interpolation-panel {
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.interpolation-panel .interpolation-image {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.interpolation-video-column {
+}
+
+.interpolation-panel .slider {
+  margin: 0 !important;
+}
+
+.interpolation-panel .slider {
+  margin: 0 !important;
+}
+
+#interpolation-image-wrapper {
+  width: 100%;
+}
+#interpolation-image-wrapper img {
+  border-radius: 5px;
+}
+
+/* Task galleries use the original page's headings, media frames and carousel controls. */
+#real-world-grasping .grasping-intro { margin-bottom: 2rem; line-height: 1.7; }
+#real-world-grasping .grasping-task + .grasping-task { margin-top: 3rem; }
+#real-world-grasping .grasping-task-description { margin-bottom: 1.5rem; }
+#real-world-grasping .grasping-single { width: calc(100% - 12px); margin: 0 auto; }
+#real-world-grasping figcaption { padding: .75rem .25rem 1rem; }
+#real-world-grasping .grasping-speed { display: inline-block; margin-left: .5rem; color: #666; font-size: .85rem; }
+
+/* Center grasping arrows on the picture, clear of the video controls. */
+#real-world-grasping .slider-navigation-next,
+#real-world-grasping .slider-navigation-previous {
+  top: var(--comparison-video-middle, 50%);
+  margin-top: 0;
+  transform: translateY(-50%);
+}
+
+/* Balance the paper title into two lines on desktop. */
+.publication-title.title {
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+@media screen and (min-width: 900px) {
+  .publication-title-line { display: block; white-space: nowrap; }
+}
+
+/* Four real-world recordings stay together in one row. */
+.real-navigation-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.5rem, 1.5vw, 1.5rem); width: 78%; max-width: 1100px; margin: 0 auto; }
+.real-navigation-example { margin: 0; min-width: 0; }
+.real-navigation-media { aspect-ratio: 9 / 16; background: #111; }
+.real-navigation-media video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.real-navigation-example figcaption { margin-top: .75rem; font-size: clamp(.75rem, 1.3vw, 1.125rem); }
+
+.real-navigation-speed { margin-bottom: .5rem; font-size: 1rem; }
+
+@media screen and (max-width: 900px) {
+  .real-navigation-gallery { width: 100%; }
+}
